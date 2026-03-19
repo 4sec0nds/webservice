@@ -1,0 +1,10 @@
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\bin\Debug\DAL.dll
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\bin\Debug\DAL.pdb
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\bin\Debug\DTO.dll
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\bin\Debug\DTO.pdb
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\obj\Debug\DAL.dll
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\obj\Debug\DAL.pdb
+D:\KTLTService\LTMT4_CD232193_NguyenPhucThang_DE07\project\LTMT4_PhucThang\DAL\bin\Debug\DAL.dll.config

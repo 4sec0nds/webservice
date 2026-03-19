@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BUS/BUS.csproj" Id="fd335d89-2803-403f-a7ae-17ee766f061d" />
+  <Project Path="DAL/DAL.csproj" Id="378aa961-7fcf-4cf0-b0fa-618e2d15c255" />
+  <Project Path="DTO/DTO.csproj" Id="db7dd025-d996-425f-b002-d82cbdf95ad0" />
+  <Project Path="LTMT4_CD232193_NguyenPhucThang_DE07/LTMT4_CD232193_NguyenPhucThang_DE07.csproj" Id="73f3bf66-4fe1-46d6-8a60-94e72f3b278c" />
+  <Project Path="Service/Service.csproj" Id="860d54c3-7e0c-4ae7-9590-9318eb83bda4" />
+</Solution>
